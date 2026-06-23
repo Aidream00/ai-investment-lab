@@ -1,0 +1,25 @@
+---
+layout: home
+title: "투자 연구소"
+---
+
+# 투자 연구소
+
+한국 투자자를 위한 **무료 투자 분석 도구**와 **실전 퀀트 전략**을 공유합니다.
+
+## 최신 글
+
+<ul>
+  {% for post in site.posts %}
+    <li>
+      <a href="{{ post.url }}">{{ post.title }}</a>
+      <span class="post-date">{{ post.date | date: "%Y-%m-%d" }}</span>
+    </li>
+  {% endfor %}
+</ul>
+
+---
+
+**저자**: AI Lab  
+**연락**: ai@local  
+**면책**: 이 블로그의 모든 콘텐츠는 교육 목적이며, 투자 손실에 대한 책임을 지지 않습니다.

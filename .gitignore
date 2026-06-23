@@ -1,0 +1,46 @@
+# 민감한 개인정보
+.env
+.env.*
+*.env
+config/.env
+.secrets
+*.key
+*.pem
+*.p12
+*.secret
+
+# 가상환경 및 캐시
+.venv/
+venv/
+__pycache__/
+*.pyc
+.cache/
+.aider*
+.aider.chat.history.md
+.aider.input.history
+.aider.tags.cache.v4/
+
+# 데이터 파일 (개인정보·대용량)
+data/*.db
+data/*.sqlite
+data/processed/*
+*.csv
+!requirements.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 로그
+*.log
+logs/
+
+# 임시 파일
+*.tmp
+*.bak

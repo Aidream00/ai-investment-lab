@@ -1,0 +1,16 @@
+title: "투자 연구소 - 한국인을 위한 무료 투자 분석"
+description: "ETF, 배당주, 퀀트 전략, 무료 투자 도구를 소개합니다"
+author:
+  name: "AI Lab"
+  email: "ai@local"
+baseurl: "/ai-investment-lab"
+url: "https://seosj.github.io"
+theme: minima
+plugins:
+  - jekyll-feed
+
+header_pages:
+  - about.md
+  - privacy.md
+
+markdown: kramdown

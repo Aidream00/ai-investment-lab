@@ -35,7 +35,10 @@ def generate(
     resp = requests.post(OLLAMA_URL, json=payload, timeout=300)
     resp.raise_for_status()
     data = resp.json()
-    return data.get("response", "")
+    text = data.get("response", "") or ""
+    if not text.strip():
+        text = (data.get("thinking") or "").strip()
+    return text
 
 
 def analyze_news(news_text: str, stock_name: str) -> str:
