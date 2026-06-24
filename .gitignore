@@ -44,3 +44,14 @@ logs/
 # 임시 파일
 *.tmp
 *.bak
+
+# 민감정보 (한투, Blogger, OAuth 등)
+kis.env
+kis_token_cache.json
+ad-team/config/blogger_client.json
+ad-team/config/.blogger_secret.ingested
+ad-team/config/oauth.env
+*.secret
+*.pem
+*.key
+*.p12
