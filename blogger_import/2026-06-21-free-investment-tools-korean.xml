@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<entry xmlns='http://www.w3.org/2005/Atom'>
+  <title type='text'>한국 투자자가 무료로 사용할 수 있는 최고의 투자 분석 도구 5가지</title>
+  <published>2026-06-21T15:50:00T+0900:00+09:00</published>
+  <updated>2026-06-21T15:50:00T+0900:00+09:00</updated>
+  <author><name>AI Investment Lab</name></author>
+  <category scheme='http://www.blogger.com/atom/ns#' term='투자도구'/>
+  <category scheme='http://www.blogger.com/atom/ns#' term='무료도구'/>
+  <category scheme='http://www.blogger.com/atom/ns#' term='ETF'/>
+  <category scheme='http://www.blogger.com/atom/ns#' term='퀀트'/>
+  <content type='html'>&lt;![CDATA[
+<p>투자 분석은 이제 전문가만의 영역이 아닙니다. 한국 투자자도 무료로 강력한 분석 도구를 활용할 수 있습니다. 이 글에서는 <b>2025년 기준 가장 실용적인 무료 투자 분석 도구 5가지</b>를 소개합니다.</p>
+<br/>
+<h2>1. FinanceDataReader (파이썬)</h2>
+<p>FinanceDataReader는 한국 주식, ETF, 지수, 해외 주식 데이터를 무료로 제공하는 라이브러리입니다. 별도의 API 키 없이 pandas와 연동해 사용할 수 있습니다.</p>
+<br/>
+<pre><code class="language-python">
+import FinanceDataReader as fdr
+
+# 삼성전자 2024년 환 데이터
+df = fdr.DataReader('005930', '2024-01-01', '2024-12-31')
+print(df.head())
+</pre></code>
+<br/>
+<p>장점:</p>
+<ul>
+<li>KOSPI, KOSDAQ, ETF 전체 종목 지원</li>
+<li>해외 주식(나스닥, S&P500)도 가능</li>
+<li>pandas 및 matplotlib과 즉시 연동</li>
+</ul>
+<br/>
+<p>단점: 속도 제한이 있을 수 있으니 대량 조회 시 유의</p>
+<br/>
+<h2>2. OpenDART (기업 공시 데이터)</h2>
+<p>KRX 공시 데이터를 API로 제공합니다. 기업의 사업보고서, 주요사항 공시를 받아 Fundamental 분석에 활용합니다.</p>
+<br/>
+<p>공식 문서: https://opendart.fss.or.kr</p>
+<br/>
+<h2>3. Ollama + 로컬 LLM (AI 분석 어시스턴트)</h2>
+<p>LLM을 직접 운용해 투자 보고서를 생성하거나 뉴스를 요약할 수 있습니다. 로컬에서 실행되므로 <b>비용zero, 프라이버시 보호</b>가 장점입니다.</p>
+<br/>
+<pre><code class="language-bash">
+ollama run llama3.1:latest
+</pre></code>
+<br/>
+<p>활용 예:</p>
+<ul>
+<li>배당 분석 보고서 작성</li>
+<li>재무제표 해석</li>
+<li>투자 일지 자동 정리</li>
+</ul>
+<br/>
+<h2>4. TradingView (차트 & 스크리너)</h2>
+<p>무료 버전으로도 강력한 차트와 스크리너를 제공합니다. 한국 투자자 커뮤니티에서 인기 있는 기능:</p>
+<ul>
+<li>Pine Script로 자체 지표 개발</li>
+<li>사회적 트레이딩 (아이디어 공유)</li>
+<li>ETF/배당주 스크리너</li>
+</ul>
+<br/>
+<h2>5. 네이버 금융 & investing.com (데이터 보조)</h2>
+<p>직접 데이터를 확인하거나, 해외 지수/원자재 가격을 확인할 때 유용합니다. API가 아니더라도 빠른 참조용으로 충분합니다.</p>
+<br/>
+<p>---</p>
+<br/>
+<h2>마치며</h2>
+<p>무료 도구만 잘 조합해도 유료 툴 못지않은 분석 환경을 구축할 수 있습니다. 다음 글에서는 이 도구들을 활용해 <b>실제 ETF 배당 포트폴리오를 구성</b>하는 방법을 알아보겠습니다.</p>
+]]&gt;</content>
+</entry>

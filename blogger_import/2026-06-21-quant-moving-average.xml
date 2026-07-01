@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<entry xmlns='http://www.w3.org/2005/Atom'>
+  <title type='text'>퀀트 전략 입문: 이동평균선 골드크로스 실전 구현</title>
+  <published>2026-06-21T16:30:00T+0900:00+09:00</published>
+  <updated>2026-06-21T16:30:00T+0900:00+09:00</updated>
+  <author><name>AI Investment Lab</name></author>
+  <category scheme='http://www.blogger.com/atom/ns#' term='퀀트'/>
+  <category scheme='http://www.blogger.com/atom/ns#' term='전략'/>
+  <category scheme='http://www.blogger.com/atom/ns#' term='이동평균선'/>
+  <category scheme='http://www.blogger.com/atom/ns#' term='코딩'/>
+  <content type='html'>&lt;![CDATA[
+<p>이동평균선은 가장 오래된 기술적 지표 중 하나이지만, 여전히 강력한 신호를 제공합니다. 특히 <b>단기선이 장기선을 상향 돌파하는 골드크로스</b>는 매수 신호로 널리 쓰입니다. 이 글에서는 Python + FinanceDataReader로 실제 구현합니다.</p>
+<br/>
+<h2>왜 이동평균선인가?</h2>
+<br/>
+<p>1. <b>직관적 이해</b>: 추세를 시각적으로 파악하기 쉬움</p>
+<p>2. <b>검증된 역사</b>: 수십년간 백테스트된 수많은 전략의 기초</p>
+<p>3. <b>조합 가능성</b>: RSI, 볼린저 밴드, MACD와 혼합해 정확도 향상</p>
+<br/>
+<h2>핵심 개념</h2>
+<br/>
+<h3>단순이동평균 (SMA)</h3>
+<pre><code class="language-python">
+df['sma20'] = df['Close'].rolling(20).mean()
+df['sma60'] = df['Close'].rolling(60).mean()
+</pre></code>
+<br/>
+<h3>골드크로스 / 데드크로스 조건</h3>
+<pre><code class="language-python">
+prev = df.iloc[-2]   # 전일
+last = df.iloc[-1]   # 금일
+
+golden_cross = prev['sma20'] &lt; prev['sma60'] and last['sma20'] &gt; last['sma60']
+dead_cross   = prev['sma20'] &gt; prev['sma60'] and last['sma20'] &lt; last['sma60']
+</pre></code>
+<br/>
+<h2>거래량 필터 추가</h2>
+<br/>
+<p>골드크로스만으로는 잡음이 많습니다. <b>거래량 확인</b>을 추가하면 신뢰도가 크게 오릅니다.</p>
+<br/>
+<pre><code class="language-python">
+avg_volume = df['Volume'].rolling(20).mean().iloc[-1]
+volume_surge = last['Volume'] &gt; avg_volume * 1.5
+</pre></code>
+<br/>
+<p>평소보다 1.5배 이상 거래가 터졌다면, 추세 전환에 돈이 몰리고 있다는 뜻입니다.</p>
+<br/>
+<h2>Python 전체 구현</h2>
+<br/>
+<pre><code class="language-python">
+import FinanceDataReader as fdr
+import pandas as pd
+from datetime import datetime
+
+def moving_average_screener(start='2024-01-01', top_n=20):
+    stocks = fdr.StockListing('KOSPI')
+    end = datetime.today().strftime('%Y-%m-%d')
+    candidates = []
+
+    for _, row in stocks.head(100).iterrows():
+        code = row['Code']
+        try:
+            df = fdr.DataReader(code, start, end)
+            if df.empty and len(df) &lt; 60:
+                continue
+
+            df['ma20'] = df['Close'].rolling(20).mean()
+            df['ma60'] = df['Close'].rolling(60).mean()
+
+            if len(df) &lt; 2:
+                continue
+            prev, last = df.iloc[-2], df.iloc[-1]
+            avg_vol = df['Volume'].rolling(20).mean().iloc[-1]
+
+            if prev['ma20'] &lt; prev['ma60'] and last['ma20'] &gt; last['ma60']:
+                if last['Volume'] &gt; avg_vol * 1.5:
+                    candidates.append({
+                        'code': code,
+                        'name': row['Name'],
+                        'close': last['Close'],
+                        'volume': last['Volume'],
+                    })
+        except Exception:
+            continue
+
+    return pd.DataFrame(candidates)
+</pre></code>
+<br/>
+<h2>극단화된 골드크로스 회피하기</h2>
+<br/>
+<p>골드크로스가 반드시 상승장 시작은 아닙니다. 횡보장에서의 교차는 <b>양봉 시그널</b>이 될 수 있습니다. 다음을 추가로 확인하세요:</p>
+<ul>
+<li>60일선 기울기(상승 중인지)</li>
+<li>전체 시장 지수와의 상대 강도</li>
+<li>5일선과의 괴리율(과매수 확인)</li>
+</ul>
+<br/>
+<p>---</p>
+<br/>
+<h2>마치며</h2>
+<br/>
+<p>이동평균선은 단순하지만, <b>다른 지표와의 조합</b>으로 강력해집니다. 다음 글에서는 RSI를 함께 사용해 과매수 구간을 필터링하는 방법을 소개합니다.</p>
+]]&gt;</content>
+</entry>

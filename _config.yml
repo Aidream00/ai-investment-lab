@@ -4,7 +4,7 @@ author:
   name: "AI Lab"
   email: "ai@local"
 baseurl: "/ai-investment-lab"
-url: "https://seosj.github.io"
+url: "https://aidream00.github.io"
 theme: minima
 plugins:
   - jekyll-feed

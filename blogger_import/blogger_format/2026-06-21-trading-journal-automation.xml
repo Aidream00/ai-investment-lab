@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<blogger>
+  <post>
+    <title type='text'>투자 일지 자동화 — Telegram 챗봇으로 매매 기록을 남기는 방법</title>
+    <pubDate>2026-06-21 16:55:00 +0900</pubDate>
+    <category scheme='http://www.blogger.com/atom/ns#' term='자동화'/>
+    <category scheme='http://www.blogger.com/atom/ns#' term='Telegram'/>
+    <category scheme='http://www.blogger.com/atom/ns#' term='투자일지'/>
+    <category scheme='http://www.blogger.com/atom/ns#' term='업무효율화'/>
+    <content type='html'>&lt;![CDATA[
+<p>"내가 왜 그때 샀을까?" — 혼자만의 기억에 의존하면 정확한 원인을 잊기 쉽습니다. <b>Telegram 봇 + 로컬 DB</b>로 매매 일지를 자동 기록하면 투자 패턴이 명확해집니다.</p>
+<br/>
+<h2>동작 흐름</h2>
+<br/>
+<pre><code class="language-">
+매수/매도 판단 → Telegram 봇에 기록 저장 → PCS DB 보관 → 주간 리포트 자동 생성
+</pre></code>
+<br/>
+<h2>구현 예시 (간단한 봇)</h2>
+<br/>
+<pre><code class="language-python">
+import requests, sqlite3
+from datetime import datetime
+
+def log_trade(action, code, price, reason):
+    bot_token = "YOUR_TOKEN"
+    chat_id = "YOUR_CHAT_ID"
+    text = f"{action} @ {code} | {price:,}원 | {reason}"
+    
+    # 1) 텔레그램 전송
+    requests.post(f"https://api.telegram.org/bot{bot_token}/sendMessage",
+                  data={"chat_id": chat_id, "text": text})
+    
+    # 2) DB 저장
+    db = sqlite3.connect("trades.db")
+    db.execute("INSERT INTO trades VALUES (?,?,?,?,?)",
+               (datetime.now().isoformat(), action, code, price, reason))
+    db.commit()
+    db.close()
+</pre></code>
+<br/>
+<h2>텔레그램 활용 포인트</h2>
+<br/>
+<ul>
+<li>클라이언트가 이미 Telegram을 쓰고 있으므로 별도 앱 설치 불필요</li>
+<li>`/buy`, `/sell`, `/note` 명령으로 빠르게 기록</li>
+<li>주간 자동 리포트와 연동하면 **투자 성향 분석**도 가능</li>
+</ul>
+<br/>
+<h2>주간 자동 리포트 예시</h2>
+<br/>
+<pre><code class="language-python">
+def weekly_report():
+    db = sqlite3.connect("trades.db")
+    rows = db.execute("SELECT * FROM trades WHERE date &gt;= date('now', '-7 days')").fetchall()
+    report = "# 주간 매매 리포트\n\n"
+    for r in rows:
+        report += f"- {r[0]} | {r[1]} {r[2]} | {r[3]:,}원\n"
+    return report
+</pre></code>
+<br/>
+<p>---</p>
+<br/>
+<h2>확장 아이디어</h2>
+<br/>
+<ul>
+<li>PCS-core의 `advisor` 기능과 연동: trade 기록을 바탕으로 다음 주 전략 제안</li>
+<li>이미지 차트 첨부 기능: 매수/매도 당일 차트 이미지를 Telegram에 전송</li>
+<li>`/stats` 명령: 승률, 손익비, 최대손실 대시보드</li>
+</ul>
+<br/>
+<p>---</p>
+<br/>
+<p>투자 일지는 단순 기록이 아니라 <b>자신의 전략을 객관적으로 보는 도구</b>입니다. 다음 글에서는 투자에서 감정을 관리하는 방법을 다루겠습니다.</p>
+]]&gt;</content>
+    <tags/>
+  </post>
+</blogger>

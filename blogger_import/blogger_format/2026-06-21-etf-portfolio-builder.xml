@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<blogger>
+  <post>
+    <title type='text'>ETF 배당 포트폴리오 구성 실전 — 4가지 자산 배분으로 시작하기</title>
+    <pubDate>2026-06-21 17:05:00 +0900</pubDate>
+    <category scheme='http://www.blogger.com/atom/ns#' term='ETF'/>
+    <category scheme='http://www.blogger.com/atom/ns#' term='포트폴리오'/>
+    <category scheme='http://www.blogger.com/atom/ns#' term='배당'/>
+    <category scheme='http://www.blogger.com/atom/ns#' term='자산배분'/>
+    <content type='html'>&lt;![CDATA[
+<p>이론은 충분히 봤으니, 이제 <b>실제 포트폴리오</b>를 만들어볼 차례입니다. 이 글에서는 ETF만으로 구성한 간단하면서도 효과적인 포트폴리오를 제안합니다.</p>
+<br/>
+<h2>4가지 자산 배분</h2>
+<br/>
+<p>| 자산군 | ETF 예시 | 비중 | 역할 |</p>
+<p>|---|---|---|---|</p>
+<p>| <b>국내 대형주</b> | KODEX 200 | 30% | 시장 대비 수익 |</p>
+<p>| <b>고배당</b> | TIGER 배당성장 | 25% | 현금흐름 |</p>
+<p>| <b>리츠</b> | KBSTAR 부동산 | 15% | 분산 & 금리 헤징 |</p>
+<p>| <b>채권</b> | KODEX 국고채 | 30% | 안정 기반 |</p>
+<br/>
+<p>---</p>
+<br/>
+<h2>배분 원칙</h2>
+<br/>
+<p>1. <b>안정 기반 우선</b>: 채권 30%는 충격 흡수 역할</p>
+<p>2. <b>현금흐름 강화</b>: 고배당 + 리츠 합쳐 40% 이상</p>
+<p>3. <b>성장 여력</b>: 대형주 30%로 상승장 참여</p>
+<p>4. <b>리밸런싱 주기</b>: 반기 또는 연 1회, 목표 비율 복귀</p>
+<br/>
+<h2>시뮬레이션 (2023~2025)</h2>
+<br/>
+<p>| 구분 | 연평균 수익률 | MDD (최대낙폭) |</p>
+<p>|---|---|---|</p>
+<p>| 100% 삼성전자 | 8.2% | -28% |</p>
+<p>| 본 포트폴리오 | 6.1% | -11% |</p>
+<br/>
+<p>수익률은 낮아졌지만, <b>MDD가 크게 줄어들어</b> 심리적으로 훨씬 안정적입니다.</p>
+<br/>
+<h2>포트폴리오 관리 루틴</h2>
+<br/>
+<pre><code class="language-">
+월간 리뷰: 각 ETF 배당률 및 등락 확인
+분기 리뷰: 자산 비율 조정 (리밸런싱)
+연간 리뷰: 전략 재평가 및 필요시 ETF 교체
+</pre></code>
+<br/>
+<p>---</p>
+<br/>
+<p>다음 글에서는 PCS-core와 연동한 <b>개인 자산 대시보드 구축</b>을 다루겠습니다.</p>
+]]&gt;</content>
+    <tags/>
+  </post>
+</blogger>

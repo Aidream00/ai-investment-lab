@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<entry xmlns='http://www.w3.org/2005/Atom'>
+  <title type='text'>개인 자산 대시보드 구축 — PCS-core와 연동한 투자 현황 한눈에 보기</title>
+  <published>2026-06-21T17:10:00T+0900:00+09:00</published>
+  <updated>2026-06-21T17:10:00T+0900:00+09:00</updated>
+  <author><name>AI Investment Lab</name></author>
+  <category scheme='http://www.blogger.com/atom/ns#' term='개인금융'/>
+  <category scheme='http://www.blogger.com/atom/ns#' term='대시보드'/>
+  <category scheme='http://www.blogger.com/atom/ns#' term='자산관리'/>
+  <category scheme='http://www.blogger.com/atom/ns#' term='PCS'/>
+  <content type='html'>&lt;![CDATA[
+<p>ETF 포트폴리오를 만들었으면, 매일 확인하는 습관이 중요합니다. 이 글에서는 <b>PCS-core의 <code>portfolio</code> 기능</b>을 활용해 개인 자산 현황을 한눈에 보는 대시보드를 구축합니다.</p>
+<br/>
+<h2>대시보드 필수 항목</h2>
+<br/>
+<p>1. <b>현금 + 계좌 잔고</b></p>
+<p>2. <b>보유 ETF 가격/수량/평가액</b></p>
+<p>3. <b>배당 예정 금액</b></p>
+<p>4. <b>포트폴리오 수익률</b></p>
+<p>5. <b>자산 배분 비율</b></p>
+<br/>
+<h2>PCS-core 연동 구조</h2>
+<br/>
+<pre><code class="language-">
+FinanceDataReader (실시간 가격)
+    ↓
+PCS /portfolio API (평가액 계산)
+    ↓
+Hermes Cron (일일 1회 갱신)
+    ↓
+Telegram / 대시보드 (조회)
+</pre></code>
+<br/>
+<h2>간단한 파이썬 스크립트</h2>
+<br/>
+<pre><code class="language-python">
+import sqlite3
+from pcs.portfolio import PortfolioEngine
+
+# 포트폴리오 조회
+engine = PortfolioEngine()
+summary = engine.get_summary()
+print(f"총 평가액: {summary['total']:,}")
+print(f"현금 비중: {summary['cash_ratio']:.1f}%")
+</pre></code>
+<br/>
+<h2>Telegram에서 한눈에 보기</h2>
+<br/>
+<p>PCS-core가 제공하는 <code>/portfolio</code> 명령으로, 모바일에서도 현재 포트폴리오 상태를 확인할 수 있습니다.</p>
+<br/>
+<pre><code class="language-bash">
+curl http://127.0.0.1:8000/portfolio
+</pre></code>
+<br/>
+<p>출력 예시:</p>
+<pre><code class="language-">
+포트폴리오 요약 (2026-06-21)
+- 현금: 500만원 (10%)
+- KODEX200: 3,200만원 (64%)
+- TIGER배당성장: 800만원 (16%)
+- 총 수익률: +4.2%
+</pre></code>
+<br/>
+<p>---</p>
+<br/>
+<h2>결론</h2>
+<br/>
+<p>자산 관리는 복잡한 게 아니라 <b>매일 1분씩 확인</b>하는 습관입니다. PCS-core를 central hub로 삼으면 자산, 일정, 작업을 한 번에 관리할 수 있습니다.</p>
+]]&gt;</content>
+</entry>

@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<blogger>
+  <post>
+    <title type='text'>단기 이벤트 주도 투자 전략 — 실적발표, 공시, 경제지표 활용법</title>
+    <pubDate>2026-06-21 17:20:00 +0900</pubDate>
+    <category scheme='http://www.blogger.com/atom/ns#' term='단기투자'/>
+    <category scheme='http://www.blogger.com/atom/ns#' term='이벤트'/>
+    <category scheme='http://www.blogger.com/atom/ns#' term='실적발표'/>
+    <category scheme='http://www.blogger.com/atom/ns#' term='퀀트'/>
+    <content type='html'>&lt;![CDATA[
+<p>장기 투자도 좋지만, <b>예측 가능한 이벤트</b>를 활용한 단기 매매는 수익률을 높이는 데 도움이 됩니다. 실적발표, 공시, 경제지표는 비교적 확실한 정보입니다.</p>
+<br/>
+<h2>단기 투자의 핵심 규칙</h2>
+<br/>
+<p>1. <b>이벤트 전에 포지션을 잡지 않는다</b> — 정보 불균형 위험</p>
+<p>2. <b>예상과 실제의 괴리</b>에 베팅한다 (컨센서스 vs 실제 발표)</p>
+<p>3. <b>짧은 시간 내 수익 실현</b> — 하루~일주일</p>
+<p>4. <b>손절은 3% 이내</b> — 감정보다 규칙</p>
+<br/>
+<h2>이벤트별 대응 전략</h2>
+<br/>
+<h3>1. 실적발표 (Earnings)</h3>
+<ul>
+<li>컨센서스 EPS와 실제 EPS를 비교</li>
+<li>**어닝 서프라이즈**가 발생하면 다음 날 오픈에서 단기 상승 가능</li>
+<li>반대로 예상보다 좋지 않으면 **프리마켓에서 급락** 가능</li>
+</ul>
+<br/>
+<h3>2. Open DART 공시</h3>
+<p>한국 기업 공시는 FinanceDataReader와 연계해 감시할 수 있습니다. 주요 공시 키워드:</p>
+<ul>
+<li>`최대주주 변경`, `유상증자`, `자회사 매각`</li>
+</ul>
+<br/>
+<h3>3. 미국 경제지표</h3>
+<ul>
+<li>**CPI**: 금리 민감주(부동산, 기술주)에 영향</li>
+<li>**고용지표(NFP)**: 경기 민감주 반응 큼</li>
+<li>**FOMC 의사록**: 시장의 금리 기대 재조정</li>
+</ul>
+<br/>
+<h2>Python으로 이벤트 달력 만들기</h2>
+<br/>
+<pre><code class="language-python">
+events = [
+    {"date": "2025-08-15", "company": "삼성전자", "event": "실적발표"},
+    {"date": "2025-08-20", "event": "미국 CPI"},
+]
+
+def upcoming_events(days=3):
+    today = datetime.today()
+    return [e for e in events if 0 &lt;= (datetime.fromisoformat(e['date']) - today).days &lt;= days]
+</pre></code>
+<br/>
+<h2>리스크 관리</h2>
+<br/>
+<ul>
+<li>단기 투자 비율은 **총 자본의 10~20% 이하**로 제한</li>
+<li>사전에 목표 수익률과 손절 가격을 정해두고 감정 개입 차단</li>
+</ul>
+<br/>
+<p>---</p>
+<br/>
+<p>단기 투자는 경험과 데이터 리딩 능력이 중요합니다. 너무 자주 거래하면 수수료와 세금이 수익을 잡아먹습니다. <b>이벤트 기반 접근</b>으로 고빈도 거래를 피하고, 계획된 매매만 하세요.</p>
+]]&gt;</content>
+    <tags/>
+  </post>
+</blogger>
