@@ -1,4 +1,5 @@
 ---
+description: ""
 title: "개인 자산 대시보드 구축 — PCS-core와 연동한 투자 현황 한눈에 보기"
 date: 2026-06-21 17:10:00 +0900
 categories: [개인금융, 대시보드, 자산관리, PCS]
@@ -33,6 +34,7 @@ import sqlite3
 from pcs.portfolio import PortfolioEngine
 
 # 포트폴리오 조회
+
 engine = PortfolioEngine()
 summary = engine.get_summary()
 print(f"총 평가액: {summary['total']:,}")

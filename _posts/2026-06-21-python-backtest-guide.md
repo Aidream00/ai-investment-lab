@@ -1,4 +1,5 @@
 ---
+description: ""
 title: "파이썬 백테스트 입문 — 전략의 과거 성과를 검증하는 방법"
 date: 2026-06-21 16:35:00 +0900
 categories: [퀀트, 백테스트, 파이썬, Backtrader]

@@ -1,4 +1,5 @@
 ---
+description: ""
 title: "투자 일지 자동화 — Telegram 챗봇으로 매매 기록을 남기는 방법"
 date: 2026-06-21 16:55:00 +0900
 categories: [자동화, Telegram, 투자일지, 업무효율화]

@@ -1,4 +1,5 @@
 ---
+description: ""
 title: "미국 주식 배당주 투자 — REIT와 배당왕(Dividend Aristocrats) 완벽 가이드"
 date: 2026-06-21 16:45:00 +0900
 categories: [미국주식, 배당, REIT, 투자전략]

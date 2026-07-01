@@ -1,4 +1,5 @@
 ---
+description: ""
 title: "AI 기반 뉴스 감성 분석으로 매매 타이밍 잡는 법"
 date: 2026-06-21 17:15:00 +0900
 categories: [AI, 투자AI, 뉴스분석, 감성분석]
@@ -50,6 +51,7 @@ PCS-core의 cron 기능과 결합하면 매일 아침 8시, 전날 주요 뉴스
 
 ```python
 # cron 루틴 예시
+
 def morning_news_briefing():
     headlines = fetch_latest_news(codes=['005930', '000660'])
     summary = "\n".join([analyze_with_llm(h) for h in headlines])

@@ -1,4 +1,5 @@
 ---
+description: ""
 title: "퀀트 전략 입문: 이동평균선 골드크로스 실전 구현"
 date: 2026-06-21 16:30:00 +0900
 categories: [퀀트, 전략, 이동평균선, 코딩]
@@ -15,12 +16,14 @@ categories: [퀀트, 전략, 이동평균선, 코딩]
 ## 핵심 개념
 
 ### 단순이동평균 (SMA)
+
 ```python
 df['sma20'] = df['Close'].rolling(20).mean()
 df['sma60'] = df['Close'].rolling(60).mean()
 ```
 
 ### 골드크로스 / 데드크로스 조건
+
 ```python
 prev = df.iloc[-2]   # 전일
 last = df.iloc[-1]   # 금일
