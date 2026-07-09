@@ -44,3 +44,14 @@ M&A 루머, 규제 발표 등 예기치 않은 뉴스는 장중보다 프리마�
 ## 마치며
 
 시간외 거래는 정보 전달 속도가 빠를수록 유리합니다. 한국 시간 밤에 뉴스를 확인하는 습관이 있으면 프리마켓 포착이 쉬워집니다. 다음 글에서는 ETF 배당 포트폴리오를 구성하는 실전 예시를 보여드리겠습니다.
+---
+
+<h2>관련 상품 추천 (제휴 링크)</h2>
+<p>투자 자동화와 수익화에 도움이 되는 관련 상품을 확인해보세요.</p>
+<ul>
+<li><a href="https://www.coupang.com/np/search?q=%ED%88%AC%EC%9E%90+%EC%9E%90%EB%8F%99%ED%99%94&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">투자 자동화</a></li>
+<li><a href="https://www.coupang.com/np/search?q=%EC%A3%BC%EC%8B%9D+%ED%88%AC%EC%9E%90+%EC%B1%85&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">주식 투자 책</a></li>
+<li><a href="https://www.coupang.com/np/search?q=ETF+%ED%88%AC%EC%9E%90&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">ETF 투자</a></li>
+<li><a href="https://www.coupang.com/np/search?q=%EC%9E%AC%ED%85%8C%ED%81%AC+%EC%B1%85&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">재테크 책</a></li>
+</ul>
+<p><small>이 링크를 통해 구매시 소정의 수수료가 발생할 수 있습니다.</small></p>

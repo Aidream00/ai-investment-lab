@@ -96,3 +96,14 @@ def moving_average_screener(start='2024-01-01', top_n=20):
 ## 마치며
 
 이동평균선은 단순하지만, **다른 지표와의 조합**으로 강력해집니다. 다음 글에서는 RSI를 함께 사용해 과매수 구간을 필터링하는 방법을 소개합니다.
+---
+
+<h2>관련 상품 추천 (제휴 링크)</h2>
+<p>투자 자동화와 수익화에 도움이 되는 관련 상품을 확인해보세요.</p>
+<ul>
+<li><a href="https://www.coupang.com/np/search?q=%ED%88%AC%EC%9E%90+%EC%9E%90%EB%8F%99%ED%99%94&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">투자 자동화</a></li>
+<li><a href="https://www.coupang.com/np/search?q=%EC%A3%BC%EC%8B%9D+%ED%88%AC%EC%9E%90+%EC%B1%85&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">주식 투자 책</a></li>
+<li><a href="https://www.coupang.com/np/search?q=ETF+%ED%88%AC%EC%9E%90&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">ETF 투자</a></li>
+<li><a href="https://www.coupang.com/np/search?q=%EC%9E%AC%ED%85%8C%ED%81%AC+%EC%B1%85&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">재테크 책</a></li>
+</ul>
+<p><small>이 링크를 통해 구매시 소정의 수수료가 발생할 수 있습니다.</small></p>

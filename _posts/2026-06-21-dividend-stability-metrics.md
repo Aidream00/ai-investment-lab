@@ -64,3 +64,14 @@ TIGER 배당성장 vs KBSTAR 고배당을 비교해 보겠습니다.
 ## 결론
 
 배당 투자는 단기 고수익보다 **장기 현금흐름**을 목표로 합니다. 배당 안정성 평가는 기업의 재무건전성과 배당정책을 읽는 훈련이기도 합니다. 다음 글에서는 이 평가 방법을 바탕으로 **실제 포트폴리오 구성**을 진행하겠습니다.
+---
+
+<h2>관련 상품 추천 (제휴 링크)</h2>
+<p>투자 자동화와 수익화에 도움이 되는 관련 상품을 확인해보세요.</p>
+<ul>
+<li><a href="https://www.coupang.com/np/search?q=%ED%88%AC%EC%9E%90+%EC%9E%90%EB%8F%99%ED%99%94&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">투자 자동화</a></li>
+<li><a href="https://www.coupang.com/np/search?q=%EC%A3%BC%EC%8B%9D+%ED%88%AC%EC%9E%90+%EC%B1%85&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">주식 투자 책</a></li>
+<li><a href="https://www.coupang.com/np/search?q=ETF+%ED%88%AC%EC%9E%90&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">ETF 투자</a></li>
+<li><a href="https://www.coupang.com/np/search?q=%EC%9E%AC%ED%85%8C%ED%81%AC+%EC%B1%85&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">재테크 책</a></li>
+</ul>
+<p><small>이 링크를 통해 구매시 소정의 수수료가 발생할 수 있습니다.</small></p>

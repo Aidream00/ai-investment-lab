@@ -60,3 +60,14 @@ ETF는 diversification과 배당 수익을 동시에 노릴 수 있는 강력한
 ---
 
 고배당 ETF는 장기적으로 복리 효과를 내는 강력한 도구입니다. 단기 가격 변동에 일희일비하지 말고, 꾸준히 분산 투자하는 자세가 중요합니다. 다음 글에서는 배당 안정성을 평가하는 구체적인 지표를 알아보겠습니다.
+---
+
+<h2>관련 상품 추천 (제휴 링크)</h2>
+<p>투자 자동화와 수익화에 도움이 되는 관련 상품을 확인해보세요.</p>
+<ul>
+<li><a href="https://www.coupang.com/np/search?q=%ED%88%AC%EC%9E%90+%EC%9E%90%EB%8F%99%ED%99%94&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">투자 자동화</a></li>
+<li><a href="https://www.coupang.com/np/search?q=%EC%A3%BC%EC%8B%9D+%ED%88%AC%EC%9E%90+%EC%B1%85&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">주식 투자 책</a></li>
+<li><a href="https://www.coupang.com/np/search?q=ETF+%ED%88%AC%EC%9E%90&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">ETF 투자</a></li>
+<li><a href="https://www.coupang.com/np/search?q=%EC%9E%AC%ED%85%8C%ED%81%AC+%EC%B1%85&channel=user&partnerCode=AF8059347" target="_blank" rel="noopener">재테크 책</a></li>
+</ul>
+<p><small>이 링크를 통해 구매시 소정의 수수료가 발생할 수 있습니다.</small></p>
